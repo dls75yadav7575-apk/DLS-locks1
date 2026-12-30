@@ -1,0 +1,8 @@
+{
+  "name": " DLS Lock ",
+  "description": "Instantly generate a fully functional native Android app lock project using Kotlin and Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

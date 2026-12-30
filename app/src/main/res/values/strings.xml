@@ -1,0 +1,69 @@
+<resources>
+    <string name="app_name">DLS Lock</string>
+    <string name="brand_lock">DLS LOCK</string>
+    <string name="brand_tools">DLS TOOLS</string>
+    <string name="brand_tagline">Native Android App Protection</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_security">Security</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">DLS Lock App Protection</string>
+    <string name="accessibility_service_description">Detects when a locked app opens on this device so DLS Lock can show the local password screen. Never reads screen content, keystrokes, or sends data.</string>
+
+    <!-- Dashboard -->
+    <string name="status_active">PROTECTION ACTIVE</string>
+    <string name="status_paused">PROTECTION PAUSED</string>
+    <string name="status_permission_needed">PERMISSION REQUIRED</string>
+    <string name="action_enable_service">Enable Protection Service</string>
+    <string name="action_open_settings">Open Settings</string>
+    <string name="stat_total">TOTAL</string>
+    <string name="stat_locked">LOCKED</string>
+    <string name="stat_open">OPEN</string>
+    <string name="filter_all">All</string>
+    <string name="filter_locked">Locked</string>
+    <string name="filter_open">Open</string>
+    <string name="search_apps_hint">Search app name or package...</string>
+    <string name="action_lock_all">Lock All</string>
+    <string name="action_unlock_all">Unlock All</string>
+    <string name="empty_apps_title">No matching apps</string>
+    <string name="empty_apps_subtitle">Try a different filter or search term.</string>
+    <string name="empty_locked_title">No apps locked yet</string>
+    <string name="empty_locked_subtitle">Toggle any app switch on the All tab to protect it.</string>
+
+    <!-- Disclosure Modal -->
+    <string name="disclosure_title">Accessibility Permission Disclosure</string>
+    <string name="disclosure_body">DLS Lock uses Android\'s AccessibilityService strictly to detect which app package enters the foreground so it can display your local password screen over apps you choose to lock.</string>
+    <string name="disclosure_point_1">Only monitors window-state package changes — canRetrieveWindowContent is set to false.</string>
+    <string name="disclosure_point_2">Never reads typed passwords, messages, screen text, or notifications.</string>
+    <string name="disclosure_point_3">Zero network access. All settings, lock lists, and password hashes stay on this device.</string>
+    <string name="disclosure_accept">Agree &amp; Open Settings</string>
+    <string name="disclosure_cancel">Not Now</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_screen_title">App Protected</string>
+    <string name="lock_screen_subtitle">Enter your DLS LOCK password to continue</string>
+    <string name="lock_password_label">Password</string>
+    <string name="lock_unlock_button">Unlock App</string>
+    <string name="lock_wrong_password">Incorrect password. Please try again.</string>
+    <string name="lock_back_home">Return Home</string>
+    <string name="lock_preview_close">Exit Preview</string>
+    <string name="lock_attempts_fmt">Failed attempts: %1$d</string>
+
+    <!-- Security & Settings -->
+    <string name="security_header">Security Controls</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="default_password_notice">Default password is active: DLS TOOLS</string>
+    <string name="custom_password_notice">Custom salted PBKDF2 password is active</string>
+    <string name="current_password_label">Current Password</string>
+    <string name="new_password_label">New Password</string>
+    <string name="confirm_password_label">Confirm New Password</string>
+    <string name="save_password_button">Update Password</string>
+    <string name="settings_header">Settings &amp; Privacy</string>
+    <string name="privacy_guarantee_title">On-Device Privacy Guarantee</string>
+    <string name="preview_lock_screen">Preview Lock Screen</string>
+    <string name="clear_activity_log">Clear Log</string>
+    <string name="reset_preferences">Reset Preferences</string>
+</resources>
